@@ -58,11 +58,11 @@ export default function SideNav() {
           </p>
           {burger}
         </div>
-        <a className="side-accent" href="#works" onClick={close}>
+        <a className="side-green" href="#works" onClick={close}>
           <IconGrid />
           <span>Works</span>
         </a>
-        <a className="side-accent" href="#skills" onClick={close}>
+        <a className="side-green" href="#skills" onClick={close}>
           <IconCode />
           <span>Skills</span>
         </a>

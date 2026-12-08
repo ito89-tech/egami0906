@@ -1,7 +1,7 @@
-/** 中央揃えの英字大見出し + 日本語サブ。紫のブロックが抜けて現れる */
+/** 英字の大見出し + 日本語サブ。緑ブロックが抜けて現れる */
 export default function SectionTitle({ en, ja }: { en: string; ja?: string }) {
   return (
-    <div className="sec-heading">
+    <div>
       <h2 className="sec-title">
         <span className="wipe wipe--soft" data-reveal>
           {en}

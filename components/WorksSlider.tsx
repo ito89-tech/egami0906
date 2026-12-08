@@ -8,7 +8,7 @@ import { ChevronLeft, ChevronRight } from "./Icons";
 const catName = (id: string) => categories.find((c) => c.id === id)?.ja ?? "";
 const domainOf = (url: string) => url.replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/$/, "");
 
-/** 中央の1枚を大きく見せ、左右に前後の実績を覗かせる無限ループ・自動再生のスライダー */
+/** 2枚表示・無限ループ・自動再生のスライダー（現在の1枚だけ拡大表示） */
 export default function WorksSlider({ items, title }: { items: Work[]; title: ReactNode }) {
   const n = items.length;
   const loop = [...items, ...items, ...items];
@@ -48,70 +48,64 @@ export default function WorksSlider({ items, title }: { items: Work[]; title: Re
 
   return (
     <div onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
-      {title}
+      <div className="sec-head">
+        {title}
+        <div className="works-controls">
+          <button type="button" className="arrow-btn" aria-label="前の実績" onClick={() => go(-1)}>
+            <ChevronLeft />
+          </button>
+          <button type="button" className="arrow-btn" aria-label="次の実績" onClick={() => go(1)}>
+            <ChevronRight />
+          </button>
+          <a href="#works-list" className="view-all">
+            VIEW ALL
+          </a>
+        </div>
+      </div>
 
       <div className="slider">
         <div
           className="slider-track"
           style={{
-            transform: `translateX(calc((100% - var(--slide-w)) / 2 - ${index} * var(--slide-w)))`,
+            transform: `translateX(calc(${-index} * var(--slide-w, 50%)))`,
             transition: animate ? "transform 0.8s cubic-bezier(0.47, 0.04, 0.35, 0.98)" : "none",
           }}
           onTransitionEnd={(e) => e.target === e.currentTarget && onEnd()}
         >
-          {loop.map((w, i) => {
-            const offset = i - index;
-            const neighbor = offset === -1 || offset === 1;
-            return (
-              <article className={`slide${offset === 0 ? " is-current" : ""}`} key={`${w.slug}-${i}`} aria-hidden={offset !== 0}>
-                <div
-                  className={`slide-visual${neighbor ? " is-neighbor" : ""}`}
-                  onClick={neighbor ? () => go(offset as 1 | -1) : undefined}
-                >
-                  <div className="device">
-                    <div className="device-laptop">
-                      <div className="device-screen">
-                        <div className="device-screen-in">
-                          <Image src={`/works/${w.slug}.webp`} alt={`${w.title} のトップページ`} width={1200} height={750} sizes="(max-width: 1023px) 85vw, 640px" />
-                        </div>
+          {loop.map((w, i) => (
+            <article className={`slide${i === index ? " is-current" : ""}`} key={`${w.slug}-${i}`} aria-hidden={i !== index && i !== index + 1}>
+              <div className="slide-visual">
+                <div className="device">
+                  <div className="device-laptop">
+                    <div className="device-screen">
+                      <div className="device-screen-in">
+                        <Image src={`/works/${w.slug}.webp`} alt={`${w.title} のトップページ`} width={1200} height={750} sizes="(max-width: 1023px) 90vw, 45vw" />
                       </div>
-                      <div className="device-base" />
                     </div>
-                    {w.mobile && (
-                      <div className="device-phone">
-                        <div className="device-phone-in">
-                          <Image src={`/works/mobile/${w.slug}.webp`} alt="" width={390} height={845} sizes="(max-width: 1023px) 20vw, 140px" />
-                        </div>
+                    <div className="device-base" />
+                  </div>
+                  {w.mobile && (
+                    <div className="device-phone">
+                      <div className="device-phone-in">
+                        <Image src={`/works/mobile/${w.slug}.webp`} alt="" width={390} height={845} sizes="12vw" />
                       </div>
-                    )}
-                  </div>
+                    </div>
+                  )}
                 </div>
-                <div className="slide-info">
-                  <p className="slide-client en">{domainOf(w.url)}</p>
-                  <a className="slide-title" href={w.url} target="_blank" rel="noopener noreferrer" tabIndex={offset === 0 ? 0 : -1}>
-                    {w.title}
-                  </a>
-                  <div className="slide-tags">
-                    <span className="tag">{catName(w.category)}</span>
-                    <span className="tag">{w.category === "webapp" ? "Webアプリ開発" : "Web制作"}</span>
-                  </div>
+              </div>
+              <div className="slide-info">
+                <p className="slide-client en">{domainOf(w.url)}</p>
+                <a className="slide-title" href={w.url} target="_blank" rel="noopener noreferrer" tabIndex={i === index ? 0 : -1}>
+                  {w.title}
+                </a>
+                <div className="slide-tags">
+                  <span className="tag">{catName(w.category)}</span>
+                  <span className="tag">{w.category === "webapp" ? "Webアプリ開発" : "Web制作"}</span>
                 </div>
-              </article>
-            );
-          })}
+              </div>
+            </article>
+          ))}
         </div>
-      </div>
-
-      <div className="works-controls">
-        <button type="button" className="arrow-btn" aria-label="前の実績" onClick={() => go(-1)}>
-          <ChevronLeft />
-        </button>
-        <a href="#works-list" className="view-all">
-          VIEW ALL
-        </a>
-        <button type="button" className="arrow-btn" aria-label="次の実績" onClick={() => go(1)}>
-          <ChevronRight />
-        </button>
       </div>
     </div>
   );

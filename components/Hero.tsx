@@ -33,11 +33,11 @@ export default function Hero() {
       <div className="wrap">
         <h1 className="mv-title">
           <span className="wipe" data-reveal style={{ ["--d" as string]: "0.1s" }}>
-            <em className="ac">設</em>計から運用まで、
+            <em className="g">設</em>計から運用まで、
           </span>
           <br />
           <span className="wipe" data-reveal style={{ ["--d" as string]: "0.4s" }}>
-            <em className="ac">ま</em>るごと、<em className="ac">ひ</em>とりで。
+            <em className="g">ま</em>るごと、<em className="g">ひ</em>とりで。
           </span>
         </h1>
 
@@ -63,7 +63,7 @@ export default function Hero() {
         </ul>
       </div>
 
-      <a href="#about" className="circle-link circle-link--v mv-link">
+      <a href="#about" className="circle-link mv-link">
         プロフィール
         <span className="circle-link-line" />
         <span className="circle-link-ring" />
