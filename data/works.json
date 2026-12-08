@@ -1,0 +1,1362 @@
+[
+  {
+    "slug": "es-cinnamon-cafe",
+    "url": "https://es-cinnamon.cafe/",
+    "title": "CAFE CINNAMON",
+    "category": "cafe"
+  },
+  {
+    "slug": "square-factory-com-coffee-stand",
+    "url": "https://square-factory.com/coffee-stand/",
+    "title": "スクエア コーヒースタンド",
+    "category": "cafe"
+  },
+  {
+    "slug": "solofreshcoffee-com",
+    "url": "https://solofreshcoffee.com/",
+    "title": "ソロフレッシュコーヒーシステム",
+    "category": "cafe"
+  },
+  {
+    "slug": "komeda-co-jp",
+    "url": "https://www.komeda.co.jp/",
+    "title": "コメダ珈琲店",
+    "category": "cafe"
+  },
+  {
+    "slug": "benzaiten-daifuku-jp",
+    "url": "https://benzaiten-daifuku.jp/",
+    "title": "フルーツ大福 弁才天",
+    "category": "sweets",
+    "featured": true,
+    "mobile": true
+  },
+  {
+    "slug": "tsuruyayoshinobu-jp",
+    "url": "https://www.tsuruyayoshinobu.jp/",
+    "title": "鶴屋吉信",
+    "category": "sweets"
+  },
+  {
+    "slug": "iroha-shiga-jp",
+    "url": "https://iroha-shiga.jp/",
+    "title": "iroHa",
+    "category": "sweets"
+  },
+  {
+    "slug": "mase-jp-com",
+    "url": "https://www.mase-jp.com/",
+    "title": "菓子舗 間瀬",
+    "category": "sweets"
+  },
+  {
+    "slug": "tohoen-com",
+    "url": "https://www.tohoen.com/",
+    "title": "稲豊園",
+    "category": "sweets"
+  },
+  {
+    "slug": "kashijikan-mugi-jp",
+    "url": "https://kashijikan-mugi.jp/",
+    "title": "菓子時間ムギ",
+    "category": "sweets"
+  },
+  {
+    "slug": "midrain-jp-pages-the-butter-cake",
+    "url": "https://midrain.jp/pages/the-butter-cake",
+    "title": "THE BUTTER CAKE",
+    "category": "sweets"
+  },
+  {
+    "slug": "kogashibutter-com",
+    "url": "https://kogashibutter.com/",
+    "title": "こがしバターケーキ",
+    "category": "sweets",
+    "featured": true,
+    "mobile": true
+  },
+  {
+    "slug": "fujiya-peko-co-jp-cakebrand",
+    "url": "https://www.fujiya-peko.co.jp/cakebrand/",
+    "title": "不二家 洋菓子ブランドサイト",
+    "category": "sweets"
+  },
+  {
+    "slug": "jiichiro-com",
+    "url": "https://jiichiro.com/",
+    "title": "治一郎",
+    "category": "sweets"
+  },
+  {
+    "slug": "snows-winter-com",
+    "url": "https://snows-winter.com/",
+    "title": "SNOWS",
+    "category": "sweets"
+  },
+  {
+    "slug": "caneleandicecream-com",
+    "url": "https://www.caneleandicecream.com/",
+    "title": "カヌレとアイス",
+    "category": "sweets"
+  },
+  {
+    "slug": "sanch-gondo-jp",
+    "url": "http://www.sanch-gondo.jp/",
+    "title": "フルーツ＆ブレッド サンチ",
+    "category": "sweets"
+  },
+  {
+    "slug": "misterdonut-jp",
+    "url": "https://www.misterdonut.jp/",
+    "title": "ミスタードーナツ",
+    "category": "sweets"
+  },
+  {
+    "slug": "krispykreme-jp",
+    "url": "https://krispykreme.jp/",
+    "title": "クリスピー・クリーム・ドーナツ",
+    "category": "sweets"
+  },
+  {
+    "slug": "b-asanoya-com",
+    "url": "https://b-asanoya.com/",
+    "title": "ブランジェ浅野屋",
+    "category": "sweets"
+  },
+  {
+    "slug": "bricolagebread-com",
+    "url": "https://bricolagebread.com/",
+    "title": "Bricolage bread ＆ co.",
+    "category": "sweets"
+  },
+  {
+    "slug": "sushi-ran-com",
+    "url": "https://www.sushi-ran.com/",
+    "title": "木屋町 蘭",
+    "category": "restaurant"
+  },
+  {
+    "slug": "unagi-shikaroku-jp",
+    "url": "https://unagi-shikaroku.jp/",
+    "title": "うなぎ料理 鹿六",
+    "category": "restaurant"
+  },
+  {
+    "slug": "tsukiji-sushiko-com",
+    "url": "https://www.tsukiji-sushiko.com/",
+    "title": "築地すし好",
+    "category": "restaurant"
+  },
+  {
+    "slug": "teuchisoba-ontake-jp",
+    "url": "http://teuchisoba-ontake.jp/",
+    "title": "手打ちそば おんたけ",
+    "category": "restaurant"
+  },
+  {
+    "slug": "gaku-togakushi-com",
+    "url": "http://gaku-togakushi.com/",
+    "title": "手打ちそば 岳",
+    "category": "restaurant"
+  },
+  {
+    "slug": "f-ichibankan-com",
+    "url": "https://www.f-ichibankan.com/",
+    "title": "尾道ラーメン壱番館",
+    "category": "restaurant"
+  },
+  {
+    "slug": "kichiri-co-jp",
+    "url": "https://kichiri.co.jp/",
+    "title": "株式会社きちりホールディングス",
+    "category": "restaurant"
+  },
+  {
+    "slug": "dpd105-com",
+    "url": "https://dpd105.com/",
+    "title": "da pai dang 105",
+    "category": "restaurant"
+  },
+  {
+    "slug": "afuri-com",
+    "url": "https://afuri.com/",
+    "title": "AFURI",
+    "category": "restaurant"
+  },
+  {
+    "slug": "samurai-curry-com",
+    "url": "https://samurai-curry.com/",
+    "title": "路地裏カリィ 侍.",
+    "category": "restaurant"
+  },
+  {
+    "slug": "gavial1982-com",
+    "url": "https://gavial1982.com/",
+    "title": "欧風カレーガヴィアル",
+    "category": "restaurant"
+  },
+  {
+    "slug": "bbqkimura-com",
+    "url": "https://www.bbqkimura.com/",
+    "title": "B.B.Q KIMURA",
+    "category": "restaurant"
+  },
+  {
+    "slug": "comecomeburger-com",
+    "url": "https://comecomeburger.com/",
+    "title": "コメコメバーガー",
+    "category": "restaurant"
+  },
+  {
+    "slug": "kirbycafe-jp-tokyo",
+    "url": "https://kirbycafe.jp/tokyo/",
+    "title": "KIRBY CAFÉ / カービィカフェ",
+    "category": "cafe"
+  },
+  {
+    "slug": "chisakosyokudou-jp",
+    "url": "https://www.chisakosyokudou.jp/",
+    "title": "ちさこ食堂",
+    "category": "restaurant"
+  },
+  {
+    "slug": "mushroomtokyo-com",
+    "url": "https://mushroomtokyo.com/",
+    "title": "MUSHROOM TOKYO",
+    "category": "restaurant"
+  },
+  {
+    "slug": "bronco-co-jp",
+    "url": "https://www.bronco.co.jp/",
+    "title": "ブロンコビリー",
+    "category": "restaurant"
+  },
+  {
+    "slug": "cajyulabo-jp",
+    "url": "https://www.cajyulabo.jp/",
+    "title": "CAJYULABO（カジュラボ）",
+    "category": "restaurant",
+    "featured": true,
+    "mobile": true
+  },
+  {
+    "slug": "kitanokazoku-jp",
+    "url": "https://www.kitanokazoku.jp/",
+    "title": "北の家族",
+    "category": "restaurant"
+  },
+  {
+    "slug": "0pct-tokyo",
+    "url": "https://www.0pct.tokyo/",
+    "title": "0% NON-ALCOHOL EXPERIENCE",
+    "category": "drink"
+  },
+  {
+    "slug": "chimney-co-jp",
+    "url": "https://www.chimney.co.jp/",
+    "title": "チムニー株式会社",
+    "category": "restaurant"
+  },
+  {
+    "slug": "showkoclub-jp",
+    "url": "https://showkoclub.jp/",
+    "title": "商工クラブ",
+    "category": "restaurant"
+  },
+  {
+    "slug": "wataru-co-jp",
+    "url": "https://wataru.co.jp/",
+    "title": "ワタル株式会社",
+    "category": "food"
+  },
+  {
+    "slug": "tosaco-brewing-com",
+    "url": "https://tosaco-brewing.com/",
+    "title": "TOSACO",
+    "category": "drink"
+  },
+  {
+    "slug": "mizuo-co-jp",
+    "url": "https://www.mizuo.co.jp/",
+    "title": "水尾｜田中屋酒造店",
+    "category": "drink"
+  },
+  {
+    "slug": "giohills-jp",
+    "url": "https://giohills.jp/",
+    "title": "ジオヒルズワイナリー",
+    "category": "drink"
+  },
+  {
+    "slug": "vinvie-jp",
+    "url": "https://vinvie.jp/",
+    "title": "VinVie",
+    "category": "drink"
+  },
+  {
+    "slug": "lemonsour-jp",
+    "url": "https://www.lemonsour.jp/",
+    "title": "LemonSour.JP",
+    "category": "drink"
+  },
+  {
+    "slug": "corona-extra-jp",
+    "url": "https://www.corona-extra.jp/",
+    "title": "Corona Extra",
+    "category": "drink"
+  },
+  {
+    "slug": "iwharper-jp",
+    "url": "https://www.iwharper.jp/",
+    "title": "I.W.HARPER",
+    "category": "drink"
+  },
+  {
+    "slug": "takanome-sake-com",
+    "url": "https://takanome-sake.com/",
+    "title": "TAKANOME（鷹ノ目）",
+    "category": "drink"
+  },
+  {
+    "slug": "premium-water-co-jp-recruit-recruiting",
+    "url": "https://premium-water.co.jp/recruit/recruiting/",
+    "title": "PREMIUM WATER 採用サイト",
+    "category": "recruit"
+  },
+  {
+    "slug": "giontsujiri-co-jp",
+    "url": "https://www.giontsujiri.co.jp/",
+    "title": "祇園辻利",
+    "category": "drink"
+  },
+  {
+    "slug": "chiran-omoiire-com",
+    "url": "https://chiran-omoiire.com/",
+    "title": "お茶のはまだ",
+    "category": "drink"
+  },
+  {
+    "slug": "mcfoods-co-jp-mabroc",
+    "url": "https://www.mcfoods.co.jp/mabroc/",
+    "title": "マブロック紅茶",
+    "category": "drink"
+  },
+  {
+    "slug": "amasake-jp",
+    "url": "https://www.amasake.jp/",
+    "title": "麹だけでつくったあまさけ",
+    "category": "drink"
+  },
+  {
+    "slug": "tresbon-co-jp",
+    "url": "https://www.tresbon.co.jp/",
+    "title": "トレボン食品",
+    "category": "drink"
+  },
+  {
+    "slug": "taniifarm-co-jp",
+    "url": "https://taniifarm.co.jp/",
+    "title": "谷井農園",
+    "category": "food"
+  },
+  {
+    "slug": "sogafarm-jp",
+    "url": "https://sogafarm.jp/",
+    "title": "曽我農園",
+    "category": "food"
+  },
+  {
+    "slug": "hohsui-co-jp",
+    "url": "https://www.hohsui.co.jp/",
+    "title": "株式会社ホウスイ",
+    "category": "food"
+  },
+  {
+    "slug": "nissui-co-jp",
+    "url": "https://www.nissui.co.jp/",
+    "title": "ニッスイ",
+    "category": "food"
+  },
+  {
+    "slug": "sennen-koujiya-jp",
+    "url": "https://www.sennen-koujiya.jp/",
+    "title": "千年こうじや",
+    "category": "food"
+  },
+  {
+    "slug": "maruiwa-jp",
+    "url": "https://maruiwa.jp/",
+    "title": "丸岩安藤わさび店",
+    "category": "food"
+  },
+  {
+    "slug": "koikeya-pridepotato-jp",
+    "url": "https://koikeya-pridepotato.jp/",
+    "title": "湖池屋プライドポテト",
+    "category": "food"
+  },
+  {
+    "slug": "kyo-hayashiya-jp",
+    "url": "https://kyo-hayashiya.jp/",
+    "title": "宇治の老舗茶舗 京はやしや",
+    "category": "sweets"
+  },
+  {
+    "slug": "odagaki-co-jp",
+    "url": "https://www.odagaki.co.jp/",
+    "title": "小田垣商店",
+    "category": "food"
+  },
+  {
+    "slug": "imo-itsumo-com",
+    "url": "https://imo-itsumo.com/",
+    "title": "菓処 芋いつも",
+    "category": "sweets"
+  },
+  {
+    "slug": "nerunoda-house-wf-co-jp",
+    "url": "https://nerunoda.house-wf.co.jp/",
+    "title": "ネルノダ｜ハウスウェルネスフーズ",
+    "category": "food"
+  },
+  {
+    "slug": "partheno-gy-jp",
+    "url": "https://partheno-gy.jp/",
+    "title": "ギリシャヨーグルト パルテノ",
+    "category": "food"
+  },
+  {
+    "slug": "lp-snaq-me",
+    "url": "https://lp.snaq.me/",
+    "title": "snaq.me",
+    "category": "food"
+  },
+  {
+    "slug": "shop-fruoats-jp",
+    "url": "https://shop.fruoats.jp/",
+    "title": "FruOats（フルオーツ）",
+    "category": "food"
+  },
+  {
+    "slug": "sukusukuball-jp",
+    "url": "https://sukusukuball.jp/",
+    "title": "SUKUSUKU BALL",
+    "category": "food"
+  },
+  {
+    "slug": "legs-co-jp",
+    "url": "https://www.legs.co.jp/",
+    "title": "株式会社レッグス",
+    "category": "corporate"
+  },
+  {
+    "slug": "positive-co-jp",
+    "url": "https://www.positive.co.jp/",
+    "title": "ポジティブドリームパーソンズ",
+    "category": "corporate"
+  },
+  {
+    "slug": "unbundle-tokyo",
+    "url": "https://www.unbundle.tokyo/",
+    "title": "UNBUNDLE",
+    "category": "drink"
+  },
+  {
+    "slug": "selvice-co-jp-recruit",
+    "url": "https://selvice.co.jp/recruit/",
+    "title": "セルビスグループ 採用サイト",
+    "category": "recruit"
+  },
+  {
+    "slug": "longlife-holding-co-jp",
+    "url": "https://www.longlife-holding.co.jp/index.php",
+    "title": "ロングライフホールディング",
+    "category": "corporate"
+  },
+  {
+    "slug": "wingvillage-holy-jp",
+    "url": "http://wingvillage.holy.jp/",
+    "title": "手延べ餃子BAR Wing Village",
+    "category": "restaurant"
+  },
+  {
+    "slug": "jfe-systems-com",
+    "url": "https://www.jfe-systems.com/",
+    "title": "JFEシステムズ",
+    "category": "tech"
+  },
+  {
+    "slug": "rainbowdiscoclub-com",
+    "url": "https://www.rainbowdiscoclub.com/",
+    "title": "Rainbow Disco Club",
+    "category": "culture"
+  },
+  {
+    "slug": "saiyo-sme-co-jp-graduate-23",
+    "url": "https://saiyo.sme.co.jp/graduate/23/",
+    "title": "ソニーミュージックグループ 新卒採用",
+    "category": "recruit"
+  },
+  {
+    "slug": "recruit-uuum-co-jp",
+    "url": "https://recruit.uuum.co.jp/",
+    "title": "UUUM 採用サイト",
+    "category": "recruit"
+  },
+  {
+    "slug": "tokyojihen-com",
+    "url": "https://tokyojihen.com/",
+    "title": "東京事変",
+    "category": "culture"
+  },
+  {
+    "slug": "asobisystem-com",
+    "url": "https://asobisystem.com/",
+    "title": "アソビシステム",
+    "category": "culture"
+  },
+  {
+    "slug": "kabukato-com",
+    "url": "https://www.kabukato.com/",
+    "title": "株式会社カトウ",
+    "category": "architecture"
+  },
+  {
+    "slug": "nakaniwainc-jp",
+    "url": "https://www.nakaniwainc.jp/",
+    "title": "中庭住宅",
+    "category": "architecture"
+  },
+  {
+    "slug": "seki-koumuten-co-jp",
+    "url": "https://seki-koumuten.co.jp/",
+    "title": "関工務店",
+    "category": "architecture"
+  },
+  {
+    "slug": "babaken-jp",
+    "url": "https://babaken.jp/",
+    "title": "馬場建築",
+    "category": "architecture"
+  },
+  {
+    "slug": "clasico-nomura-jp",
+    "url": "https://www.clasico-nomura.jp/",
+    "title": "clasico｜野村建設",
+    "category": "architecture"
+  },
+  {
+    "slug": "matsushitagumi-com",
+    "url": "http://matsushitagumi.com/",
+    "title": "松下組",
+    "category": "architecture"
+  },
+  {
+    "slug": "lifelabel-jp",
+    "url": "https://lifelabel.jp/",
+    "title": "LIFE LABEL",
+    "category": "architecture"
+  },
+  {
+    "slug": "annajona-is",
+    "url": "https://annajona.is/",
+    "title": "Anna Jóna",
+    "category": "restaurant"
+  },
+  {
+    "slug": "kyotobrewing-com",
+    "url": "https://kyotobrewing.com/",
+    "title": "京都醸造 Kyoto Brewing Co.",
+    "category": "drink"
+  },
+  {
+    "slug": "miyoshi-gifu-jp",
+    "url": "https://miyoshi-gifu.jp/",
+    "title": "株式会社MIYOSHI",
+    "category": "architecture"
+  },
+  {
+    "slug": "axseed-arc-jp",
+    "url": "https://www.axseed-arc.jp/",
+    "title": "アクシード設計事務所",
+    "category": "architecture"
+  },
+  {
+    "slug": "repair-meister-jp",
+    "url": "https://repair-meister.jp/",
+    "title": "リペアマイスター",
+    "category": "architecture"
+  },
+  {
+    "slug": "u-spaceplanning-com",
+    "url": "https://u-spaceplanning.com/",
+    "title": "ユースペースプランニング",
+    "category": "architecture"
+  },
+  {
+    "slug": "en-house-com",
+    "url": "https://en-house.com/",
+    "title": "EN HOUSE",
+    "category": "architecture"
+  },
+  {
+    "slug": "azuma-office-jp",
+    "url": "https://azuma-office.jp/",
+    "title": "東土地測量・東土地家屋調査士事務所",
+    "category": "architecture"
+  },
+  {
+    "slug": "syo-ei-com",
+    "url": "https://syo-ei.com/",
+    "title": "松栄建設",
+    "category": "architecture"
+  },
+  {
+    "slug": "buildearth-co-jp",
+    "url": "https://buildearth.co.jp/",
+    "title": "株式会社ビルドアース",
+    "category": "architecture"
+  },
+  {
+    "slug": "maeda-co-jp-recruit",
+    "url": "https://www.maeda.co.jp/recruit/",
+    "title": "前田建設工業 採用サイト",
+    "category": "recruit"
+  },
+  {
+    "slug": "sandanbeki-com",
+    "url": "https://sandanbeki.com/",
+    "title": "三段壁洞窟",
+    "category": "travel"
+  },
+  {
+    "slug": "sw-gifu-com",
+    "url": "https://www.sw-gifu.com/",
+    "title": "サイエンスワールド",
+    "category": "culture"
+  },
+  {
+    "slug": "ideskyokohama-com",
+    "url": "https://www.ideskyokohama.com/",
+    "title": "アイデスク横浜自習室",
+    "category": "education"
+  },
+  {
+    "slug": "place2-5-oliverinc-co-jp",
+    "url": "https://place2-5.oliverinc.co.jp/",
+    "title": "Place2.5｜株式会社オリバー",
+    "category": "architecture"
+  },
+  {
+    "slug": "zenandbed-com",
+    "url": "https://zenandbed.com/",
+    "title": "望月庵 ZEN&BED",
+    "category": "travel",
+    "featured": true,
+    "mobile": true
+  },
+  {
+    "slug": "japanbyvan-com",
+    "url": "https://www.japanbyvan.com/",
+    "title": "Japan by Van",
+    "category": "travel"
+  },
+  {
+    "slug": "hodaigi-camp-jp",
+    "url": "https://hodaigi-camp.jp/",
+    "title": "ほうだいぎキャンプ場",
+    "category": "travel",
+    "featured": true,
+    "mobile": true
+  },
+  {
+    "slug": "glamping-gokan-com",
+    "url": "https://glamping-gokan.com/",
+    "title": "グランピング五感",
+    "category": "travel"
+  },
+  {
+    "slug": "glamping-himitsukichi-com",
+    "url": "https://glamping-himitsukichi.com/",
+    "title": "大自然のひみつきち",
+    "category": "travel"
+  },
+  {
+    "slug": "ikeda-wj-org-castle-php",
+    "url": "https://ikeda-wj.org/castle.php",
+    "title": "いけだワイン城",
+    "category": "travel"
+  },
+  {
+    "slug": "saito-hajimeru-com",
+    "url": "https://www.saito-hajimeru.com/",
+    "title": "西都はじめるPROJECT",
+    "category": "travel"
+  },
+  {
+    "slug": "warp-city",
+    "url": "https://warp.city/",
+    "title": "ワープシティ",
+    "category": "travel"
+  },
+  {
+    "slug": "e-iju-net",
+    "url": "https://e-iju.net/",
+    "title": "えひめ移住ネット",
+    "category": "travel"
+  },
+  {
+    "slug": "brownbag-jp",
+    "url": "https://brownbag.jp/",
+    "title": "brownbag",
+    "category": "corporate"
+  },
+  {
+    "slug": "sho-ryumokkou-com",
+    "url": "https://sho-ryumokkou.com/",
+    "title": "匠龍木工社",
+    "category": "craft"
+  },
+  {
+    "slug": "ariafina-jp",
+    "url": "https://www.ariafina.jp/",
+    "title": "ARIAFINA",
+    "category": "product"
+  },
+  {
+    "slug": "4w1h-jp",
+    "url": "https://4w1h.jp/",
+    "title": "4w1h 燕三条キッチン研究所",
+    "category": "product"
+  },
+  {
+    "slug": "logicool-co-jp-ja-jp",
+    "url": "https://www.logicool.co.jp/ja-jp",
+    "title": "ロジクール",
+    "category": "product"
+  },
+  {
+    "slug": "ju-ren-jp",
+    "url": "https://ju-ren.jp/",
+    "title": "充レン",
+    "category": "product"
+  },
+  {
+    "slug": "bocco-me",
+    "url": "https://www.bocco.me/",
+    "title": "BOCCO emo",
+    "category": "product"
+  },
+  {
+    "slug": "salonia-jp",
+    "url": "https://salonia.jp/",
+    "title": "SALONIA",
+    "category": "product"
+  },
+  {
+    "slug": "balmuda-com-jp",
+    "url": "https://www.balmuda.com/jp/",
+    "title": "BALMUDA",
+    "category": "product",
+    "featured": true,
+    "mobile": true
+  },
+  {
+    "slug": "paypay-ne-jp",
+    "url": "https://paypay.ne.jp/",
+    "title": "PayPay",
+    "category": "tech"
+  },
+  {
+    "slug": "cohaco-rip",
+    "url": "https://cohaco.rip/",
+    "title": "コハコ",
+    "category": "product"
+  },
+  {
+    "slug": "coyama-net",
+    "url": "https://coyama.net/",
+    "title": "COYAMA",
+    "category": "cafe"
+  },
+  {
+    "slug": "nosson-jp",
+    "url": "https://nosson.jp/",
+    "title": "一般社団法人nosson",
+    "category": "travel"
+  },
+  {
+    "slug": "rinn-co-jp",
+    "url": "https://rinn.co.jp/",
+    "title": "RINN",
+    "category": "product"
+  },
+  {
+    "slug": "suzuki-engei-jp",
+    "url": "https://suzuki-engei.jp/",
+    "title": "すずき園芸",
+    "category": "food"
+  },
+  {
+    "slug": "suu-haa-jp",
+    "url": "https://suu-haa.jp/",
+    "title": "SuuHaa（スーハー）",
+    "category": "travel"
+  },
+  {
+    "slug": "umikara-co-jp",
+    "url": "https://umikara.co.jp/",
+    "title": "UMIKARA（うみから）",
+    "category": "food"
+  },
+  {
+    "slug": "jti-co-jp",
+    "url": "https://www.jti.co.jp/",
+    "title": "JT（日本たばこ産業）",
+    "category": "corporate"
+  },
+  {
+    "slug": "ill-co-jp",
+    "url": "https://www.ill.co.jp/",
+    "title": "株式会社アイル",
+    "category": "tech"
+  },
+  {
+    "slug": "core-co-jp",
+    "url": "https://www.core.co.jp/",
+    "title": "株式会社コア",
+    "category": "tech"
+  },
+  {
+    "slug": "kktisc-co-jp",
+    "url": "https://www.kktisc.co.jp/",
+    "title": "株式会社テスク",
+    "category": "tech"
+  },
+  {
+    "slug": "solxyz-co-jp",
+    "url": "https://www.solxyz.co.jp/",
+    "title": "株式会社ソルクシーズ",
+    "category": "tech"
+  },
+  {
+    "slug": "hacomono-jp",
+    "url": "https://www.hacomono.jp/",
+    "title": "hacomono",
+    "category": "tech"
+  },
+  {
+    "slug": "infcurion-com",
+    "url": "https://infcurion.com/",
+    "title": "インフキュリオン",
+    "category": "tech"
+  },
+  {
+    "slug": "aucfan-co-jp",
+    "url": "https://aucfan.co.jp/",
+    "title": "オークファン",
+    "category": "tech"
+  },
+  {
+    "slug": "i-freek-co-jp",
+    "url": "https://www.i-freek.co.jp/",
+    "title": "アイフリークモバイル",
+    "category": "tech"
+  },
+  {
+    "slug": "pnrm-co-jp",
+    "url": "https://pnrm.co.jp/",
+    "title": "株式会社パノラマ",
+    "category": "tech"
+  },
+  {
+    "slug": "goodpatch-com",
+    "url": "https://goodpatch.com/",
+    "title": "Goodpatch",
+    "category": "tech"
+  },
+  {
+    "slug": "rydgen-jp",
+    "url": "https://www.rydgen.jp/",
+    "title": "株式会社雷神inc.",
+    "category": "tech"
+  },
+  {
+    "slug": "fabrica-inc-jp",
+    "url": "https://fabrica-inc.jp/",
+    "title": "Fabrica. inc.",
+    "category": "tech"
+  },
+  {
+    "slug": "geechs-com",
+    "url": "https://geechs.com/",
+    "title": "ギークス株式会社",
+    "category": "tech"
+  },
+  {
+    "slug": "spacemarket-co-jp",
+    "url": "https://spacemarket.co.jp/",
+    "title": "スペースマーケット",
+    "category": "tech"
+  },
+  {
+    "slug": "anycolor-co-jp",
+    "url": "https://www.anycolor.co.jp/",
+    "title": "ANYCOLOR",
+    "category": "culture"
+  },
+  {
+    "slug": "edogawa-juukou-com",
+    "url": "http://www.edogawa-juukou.com/",
+    "title": "江戸川重工",
+    "category": "corporate"
+  },
+  {
+    "slug": "toyogosei-co-jp",
+    "url": "http://www.toyogosei.co.jp/",
+    "title": "東洋合成工業",
+    "category": "corporate"
+  },
+  {
+    "slug": "tsuchiya-inten-jp",
+    "url": "https://tsuchiya-inten.jp/",
+    "title": "土屋印店",
+    "category": "craft"
+  },
+  {
+    "slug": "100th-craypas-co-jp",
+    "url": "https://100th.craypas.co.jp/",
+    "title": "サクラクレパス 創業100周年特設サイト",
+    "category": "craft",
+    "featured": true,
+    "mobile": true
+  },
+  {
+    "slug": "kumanofude-com",
+    "url": "https://kumanofude.com/",
+    "title": "熊野筆セレクトショップ",
+    "category": "craft"
+  },
+  {
+    "slug": "kirala-jp",
+    "url": "https://www.kirala.jp/",
+    "title": "株式会社Kirala",
+    "category": "corporate"
+  },
+  {
+    "slug": "sasawashi-com",
+    "url": "https://sasawashi.com/",
+    "title": "SASAWASHI",
+    "category": "craft"
+  },
+  {
+    "slug": "blumenstrauss-jp",
+    "url": "https://blumenstrauss.jp/",
+    "title": "Blumenstrauss",
+    "category": "product"
+  },
+  {
+    "slug": "kureha-co-jp",
+    "url": "https://www.kureha.co.jp/",
+    "title": "クレハ",
+    "category": "corporate"
+  },
+  {
+    "slug": "nippon-kikai-shoji-co-jp",
+    "url": "https://nippon-kikai-shoji.co.jp/",
+    "title": "日本機械商事",
+    "category": "corporate"
+  },
+  {
+    "slug": "shartproject-com",
+    "url": "https://www.shartproject.com/",
+    "title": "SH GALLERY",
+    "category": "culture"
+  },
+  {
+    "slug": "chodoii-yosegaki-com",
+    "url": "https://chodoii-yosegaki.com/",
+    "title": "ちょうどいいよせがきサイト",
+    "category": "webapp"
+  },
+  {
+    "slug": "siro-kyoto",
+    "url": "https://siro.kyoto/",
+    "title": "素—siro",
+    "category": "craft"
+  },
+  {
+    "slug": "has-story-jp",
+    "url": "https://has-story.jp/",
+    "title": "HAS",
+    "category": "corporate"
+  },
+  {
+    "slug": "unit-base-com",
+    "url": "https://unit-base.com/",
+    "title": "株式会社ユニットベース",
+    "category": "tech"
+  },
+  {
+    "slug": "oilshock-jp",
+    "url": "http://oilshock.jp/index.html",
+    "title": "Oilshock Designs",
+    "category": "corporate"
+  },
+  {
+    "slug": "h-products-co-jp",
+    "url": "https://www.h-products.co.jp/",
+    "title": "博報堂プロダクツ",
+    "category": "corporate"
+  },
+  {
+    "slug": "dawn-corp-co-jp",
+    "url": "https://www.dawn-corp.co.jp/",
+    "title": "株式会社ドーン",
+    "category": "tech"
+  },
+  {
+    "slug": "idnet-hd-co-jp",
+    "url": "https://www.idnet-hd.co.jp/",
+    "title": "IDホールディングス",
+    "category": "tech"
+  },
+  {
+    "slug": "brand-studysapuri-jp",
+    "url": "https://brand.studysapuri.jp/",
+    "title": "スタディサプリ BRAND SITE",
+    "category": "education"
+  },
+  {
+    "slug": "corp-every-tv",
+    "url": "https://corp.every.tv/",
+    "title": "株式会社エブリー",
+    "category": "tech"
+  },
+  {
+    "slug": "digitalist-web-jp",
+    "url": "https://digitalist-web.jp/",
+    "title": "営業DX Handbook by Sansan",
+    "category": "tech"
+  },
+  {
+    "slug": "kodomonooka-nursery-jp",
+    "url": "https://kodomonooka-nursery.jp/",
+    "title": "こどもの丘ナーサリー",
+    "category": "education"
+  },
+  {
+    "slug": "poppins-co-jp-recruit",
+    "url": "https://www.poppins.co.jp/recruit/",
+    "title": "ポピンズ 採用サイト",
+    "category": "recruit"
+  },
+  {
+    "slug": "chibayouchien-ed-jp",
+    "url": "https://chibayouchien.ed.jp/",
+    "title": "千葉幼稚園",
+    "category": "education"
+  },
+  {
+    "slug": "hiroshima-yy-com",
+    "url": "https://hiroshima-yy.com/",
+    "title": "広島幼稚園",
+    "category": "education"
+  },
+  {
+    "slug": "kamispo-jp",
+    "url": "https://www.kamispo.jp/",
+    "title": "かみむらスポーツ教室",
+    "category": "education"
+  },
+  {
+    "slug": "mcs2u-com",
+    "url": "https://www.mcs2u.com/",
+    "title": "進学塾 M進",
+    "category": "education"
+  },
+  {
+    "slug": "next100-shijonawate-gakuen-ac-jp",
+    "url": "https://next100.shijonawate-gakuen.ac.jp/",
+    "title": "四條畷学園 創立100周年記念サイト",
+    "category": "education"
+  },
+  {
+    "slug": "ten-tokyo-shoseki-co-jp-text-shou",
+    "url": "https://ten.tokyo-shoseki.co.jp/text/shou/",
+    "title": "東京書籍 小学校教科書",
+    "category": "education"
+  },
+  {
+    "slug": "shiroito-co-jp",
+    "url": "https://www.shiroito.co.jp/",
+    "title": "SHIROITO",
+    "category": "craft"
+  },
+  {
+    "slug": "humanmade-co-jp",
+    "url": "https://humanmade.co.jp/",
+    "title": "HUMAN MADE",
+    "category": "product"
+  },
+  {
+    "slug": "kaiwatoorder-com",
+    "url": "https://kaiwatoorder.com/",
+    "title": "会話とオーダーメイド",
+    "category": "product"
+  },
+  {
+    "slug": "popo-q-co-jp",
+    "url": "https://popo-q.co.jp/",
+    "title": "通所介護ポポ・ケセラセラ",
+    "category": "education"
+  },
+  {
+    "slug": "kodomotoiryo-com",
+    "url": "https://kodomotoiryo.com/",
+    "title": "子どもと医療",
+    "category": "education"
+  },
+  {
+    "slug": "kanazawa21-jp",
+    "url": "https://www.kanazawa21.jp/",
+    "title": "金沢21世紀美術館",
+    "category": "culture"
+  },
+  {
+    "slug": "mpn-or-jp",
+    "url": "https://www.mpn.or.jp/",
+    "title": "一般社団法人 MPN",
+    "category": "culture"
+  },
+  {
+    "slug": "flower-valentine-com",
+    "url": "https://www.flower-valentine.com/",
+    "title": "フラワーバレンタイン",
+    "category": "culture"
+  },
+  {
+    "slug": "katch-co-jp-ex-recruit",
+    "url": "https://www.katch.co.jp/ex/recruit/",
+    "title": "キャッチネットワーク 採用サイト",
+    "category": "recruit"
+  },
+  {
+    "slug": "cri-co-jp",
+    "url": "https://www.cri.co.jp/",
+    "title": "クリーク･アンド･リバー社",
+    "category": "corporate"
+  },
+  {
+    "slug": "cyberagent-co-jp",
+    "url": "https://www.cyberagent.co.jp/",
+    "title": "サイバーエージェント",
+    "category": "tech"
+  },
+  {
+    "slug": "yamato-energy-com",
+    "url": "https://yamato-energy.com/",
+    "title": "大和電機グループ",
+    "category": "corporate"
+  },
+  {
+    "slug": "yojiya-co-jp",
+    "url": "https://www.yojiya.co.jp/",
+    "title": "よーじやグループ",
+    "category": "product"
+  },
+  {
+    "slug": "duo-reader-com",
+    "url": "https://duo-reader.com/",
+    "title": "duo·reader",
+    "category": "webapp"
+  },
+  {
+    "slug": "karuku-image-tools-pages-dev",
+    "url": "https://karuku-image-tools.pages.dev/",
+    "title": "かるく道具箱",
+    "category": "webapp"
+  },
+  {
+    "slug": "naribako-com-hyokurabe",
+    "url": "https://naribako.com/hyokurabe/",
+    "title": "表くらべ",
+    "category": "webapp"
+  },
+  {
+    "slug": "skm-ad-com",
+    "url": "http://skm-ad.com",
+    "title": "スキマド",
+    "category": "webapp",
+    "featured": true,
+    "mobile": true
+  },
+  {
+    "slug": "hiromeba-com",
+    "url": "https://hiromeba.com/",
+    "title": "ヒロメバ",
+    "category": "webapp"
+  },
+  {
+    "slug": "nedan-live",
+    "url": "https://nedan.live/",
+    "title": "値段LIVE",
+    "category": "webapp"
+  },
+  {
+    "slug": "vermillion-fudge-3a668a-netlify-app",
+    "url": "https://vermillion-fudge-3a668a.netlify.app/",
+    "title": "イベント出店利益シミュレーター",
+    "category": "webapp"
+  },
+  {
+    "slug": "mottoecampus-com",
+    "url": "https://mottoecampus.com/",
+    "title": "MottoEキャンパス",
+    "category": "webapp"
+  },
+  {
+    "slug": "rikkama-jp",
+    "url": "https://rikkama.jp/",
+    "title": "RIKKA M&A",
+    "category": "webapp"
+  },
+  {
+    "slug": "mirairadar-com",
+    "url": "https://mirairadar.com/",
+    "title": "未来レーダー（MiraiRadar）",
+    "category": "webapp"
+  },
+  {
+    "slug": "warimae-appbatake-com",
+    "url": "https://warimae.appbatake.com",
+    "title": "割前",
+    "category": "webapp"
+  },
+  {
+    "slug": "loan-tenbin-appbatake-com",
+    "url": "https://loan-tenbin.appbatake.com/",
+    "title": "ローン天秤",
+    "category": "webapp"
+  },
+  {
+    "slug": "secustudy-gyomucraft-com",
+    "url": "https://secustudy.gyomucraft.com/",
+    "title": "SecuStudy",
+    "category": "webapp"
+  },
+  {
+    "slug": "toeic-metaware-group",
+    "url": "https://toeic.metaware.group/",
+    "title": "TOEICリズム",
+    "category": "webapp"
+  },
+  {
+    "slug": "webtestnavi-com",
+    "url": "https://webtestnavi.com/",
+    "title": "WebTestNavi",
+    "category": "webapp"
+  },
+  {
+    "slug": "internet-kaisen-r-az-work",
+    "url": "https://internet-kaisen.r-az.work/",
+    "title": "わが家のネット回線診断",
+    "category": "webapp"
+  },
+  {
+    "slug": "seikaku-test-com",
+    "url": "https://seikaku-test.com",
+    "title": "性格診断 無料",
+    "category": "webapp"
+  },
+  {
+    "slug": "kondate-palette-pages-dev",
+    "url": "https://kondate-palette.pages.dev/",
+    "title": "こんだてパレット",
+    "category": "webapp"
+  },
+  {
+    "slug": "familybridge-jp",
+    "url": "https://www.familybridge.jp/",
+    "title": "FamilyBridge",
+    "category": "webapp"
+  },
+  {
+    "slug": "kuratarou-tw-tech-jp",
+    "url": "https://kuratarou.tw-tech.jp/",
+    "title": "蔵太郎（くらたろう）",
+    "category": "webapp"
+  },
+  {
+    "slug": "meyonze-github-io-plenary",
+    "url": "https://meyonze.github.io/Plenary/",
+    "title": "設備手帖 Plenary",
+    "category": "webapp"
+  },
+  {
+    "slug": "oshireco-oshiquest-fun",
+    "url": "https://oshireco.oshiquest.fun/",
+    "title": "推しびより",
+    "category": "webapp"
+  },
+  {
+    "slug": "oshi-rest-flow-base44-app",
+    "url": "https://oshi-rest-flow.base44.app",
+    "title": "推しRest",
+    "category": "webapp"
+  },
+  {
+    "slug": "nekotohoshi-com",
+    "url": "https://nekotohoshi.com/",
+    "title": "猫と星の占い部屋",
+    "category": "webapp"
+  },
+  {
+    "slug": "senko-hanabi-appbatake-com",
+    "url": "https://senko-hanabi.appbatake.com/",
+    "title": "線香花火",
+    "category": "webapp"
+  },
+  {
+    "slug": "whistle-lab-appbatake-com",
+    "url": "https://whistle-lab.appbatake.com/",
+    "title": "口笛ラボ",
+    "category": "webapp"
+  },
+  {
+    "slug": "gamerush-jp",
+    "url": "https://gamerush.jp",
+    "title": "GameRush",
+    "category": "webapp"
+  },
+  {
+    "slug": "tiermaru-com",
+    "url": "https://tiermaru.com/",
+    "title": "ティアまる",
+    "category": "webapp"
+  },
+  {
+    "slug": "shortclips-jp",
+    "url": "https://www.shortclips.jp/",
+    "title": "ShortClip",
+    "category": "webapp"
+  },
+  {
+    "slug": "wptoolslab-com-query-builder",
+    "url": "https://wptoolslab.com/query-builder/",
+    "title": "WP Query Builder",
+    "category": "webapp"
+  },
+  {
+    "slug": "unicode-viewer-appbatake-com",
+    "url": "https://unicode-viewer.appbatake.com/",
+    "title": "Unicode Viewer",
+    "category": "webapp"
+  },
+  {
+    "slug": "vulneramigo-nortelia-co-jp",
+    "url": "https://vulneramigo.nortelia.co.jp/",
+    "title": "Vulneramigo",
+    "category": "webapp"
+  }
+]

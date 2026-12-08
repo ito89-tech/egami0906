@@ -1,0 +1,884 @@
+{
+  "_comment": "slug ごとのカテゴリーと表示名（title を書くと自動取得のタイトルより優先）。featured: true でスライダーに表示。",
+  "es-cinnamon-cafe": {
+    "category": "cafe"
+  },
+  "square-factory-com-coffee-stand": {
+    "category": "cafe",
+    "title": "スクエア コーヒースタンド"
+  },
+  "solofreshcoffee-com": {
+    "category": "cafe",
+    "title": "ソロフレッシュコーヒーシステム"
+  },
+  "komeda-co-jp": {
+    "category": "cafe"
+  },
+  "benzaiten-daifuku-jp": {
+    "category": "sweets",
+    "title": "フルーツ大福 弁才天",
+    "featured": true
+  },
+  "tsuruyayoshinobu-jp": {
+    "category": "sweets"
+  },
+  "iroha-shiga-jp": {
+    "category": "sweets",
+    "title": "iroHa"
+  },
+  "mase-jp-com": {
+    "category": "sweets",
+    "title": "菓子舗 間瀬"
+  },
+  "tohoen-com": {
+    "category": "sweets",
+    "title": "稲豊園"
+  },
+  "kashijikan-mugi-jp": {
+    "category": "sweets",
+    "title": "菓子時間ムギ"
+  },
+  "midrain-jp-pages-the-butter-cake": {
+    "category": "sweets",
+    "title": "THE BUTTER CAKE"
+  },
+  "kogashibutter-com": {
+    "category": "sweets",
+    "featured": true
+  },
+  "fujiya-peko-co-jp-cakebrand": {
+    "category": "sweets",
+    "title": "不二家 洋菓子ブランドサイト"
+  },
+  "jiichiro-com": {
+    "category": "sweets"
+  },
+  "snows-winter-com": {
+    "category": "sweets",
+    "title": "SNOWS"
+  },
+  "caneleandicecream-com": {
+    "category": "sweets",
+    "title": "カヌレとアイス"
+  },
+  "sanch-gondo-jp": {
+    "category": "sweets",
+    "title": "フルーツ＆ブレッド サンチ"
+  },
+  "misterdonut-jp": {
+    "category": "sweets"
+  },
+  "krispykreme-jp": {
+    "category": "sweets"
+  },
+  "b-asanoya-com": {
+    "category": "sweets",
+    "title": "ブランジェ浅野屋"
+  },
+  "bricolagebread-com": {
+    "category": "sweets"
+  },
+  "sushi-ran-com": {
+    "category": "restaurant",
+    "title": "木屋町 蘭"
+  },
+  "unagi-shikaroku-jp": {
+    "category": "restaurant"
+  },
+  "tsukiji-sushiko-com": {
+    "category": "restaurant"
+  },
+  "teuchisoba-ontake-jp": {
+    "category": "restaurant",
+    "title": "手打ちそば おんたけ"
+  },
+  "gaku-togakushi-com": {
+    "category": "restaurant",
+    "title": "手打ちそば 岳"
+  },
+  "f-ichibankan-com": {
+    "category": "restaurant"
+  },
+  "kichiri-co-jp": {
+    "category": "restaurant"
+  },
+  "dpd105-com": {
+    "category": "restaurant",
+    "title": "da pai dang 105"
+  },
+  "afuri-com": {
+    "category": "restaurant"
+  },
+  "samurai-curry-com": {
+    "category": "restaurant",
+    "title": "路地裏カリィ 侍."
+  },
+  "gavial1982-com": {
+    "category": "restaurant"
+  },
+  "bbqkimura-com": {
+    "category": "restaurant",
+    "title": "B.B.Q KIMURA"
+  },
+  "comecomeburger-com": {
+    "category": "restaurant"
+  },
+  "kirbycafe-jp-tokyo": {
+    "category": "cafe"
+  },
+  "chisakosyokudou-jp": {
+    "category": "restaurant",
+    "title": "ちさこ食堂"
+  },
+  "mushroomtokyo-com": {
+    "category": "restaurant",
+    "title": "MUSHROOM TOKYO"
+  },
+  "bronco-co-jp": {
+    "category": "restaurant",
+    "title": "ブロンコビリー"
+  },
+  "cajyulabo-jp": {
+    "category": "restaurant",
+    "title": "CAJYULABO（カジュラボ）",
+    "featured": true
+  },
+  "kitanokazoku-jp": {
+    "category": "restaurant",
+    "title": "北の家族"
+  },
+  "0pct-tokyo": {
+    "category": "drink",
+    "title": "0% NON-ALCOHOL EXPERIENCE"
+  },
+  "chimney-co-jp": {
+    "category": "restaurant",
+    "title": "チムニー株式会社"
+  },
+  "showkoclub-jp": {
+    "category": "restaurant",
+    "title": "商工クラブ"
+  },
+  "wataru-co-jp": {
+    "category": "food"
+  },
+  "tosaco-brewing-com": {
+    "category": "drink",
+    "title": "TOSACO"
+  },
+  "mizuo-co-jp": {
+    "category": "drink",
+    "title": "水尾｜田中屋酒造店"
+  },
+  "giohills-jp": {
+    "category": "drink",
+    "title": "ジオヒルズワイナリー"
+  },
+  "vinvie-jp": {
+    "category": "drink",
+    "title": "VinVie"
+  },
+  "lemonsour-jp": {
+    "category": "drink",
+    "title": "LemonSour.JP"
+  },
+  "corona-extra-jp": {
+    "category": "drink",
+    "title": "Corona Extra"
+  },
+  "iwharper-jp": {
+    "category": "drink",
+    "title": "I.W.HARPER"
+  },
+  "takanome-sake-com": {
+    "category": "drink",
+    "title": "TAKANOME（鷹ノ目）"
+  },
+  "premium-water-co-jp-recruit-recruiting": {
+    "category": "recruit",
+    "title": "PREMIUM WATER 採用サイト"
+  },
+  "giontsujiri-co-jp": {
+    "category": "drink",
+    "title": "祇園辻利"
+  },
+  "chiran-omoiire-com": {
+    "category": "drink",
+    "title": "お茶のはまだ"
+  },
+  "mcfoods-co-jp-mabroc": {
+    "category": "drink",
+    "title": "マブロック紅茶"
+  },
+  "amasake-jp": {
+    "category": "drink",
+    "title": "麹だけでつくったあまさけ"
+  },
+  "tresbon-co-jp": {
+    "category": "drink",
+    "title": "トレボン食品"
+  },
+  "rokkofarm-jp": {
+    "category": "food",
+    "hidden": true,
+    "hiddenReason": "2026-12 時点で農園サイトではなく無関係なランキングサイトが表示されるため非掲載"
+  },
+  "taniifarm-co-jp": {
+    "category": "food",
+    "title": "谷井農園"
+  },
+  "sogafarm-jp": {
+    "category": "food"
+  },
+  "hohsui-co-jp": {
+    "category": "food",
+    "title": "株式会社ホウスイ"
+  },
+  "nissui-co-jp": {
+    "category": "food",
+    "title": "ニッスイ"
+  },
+  "sennen-koujiya-jp": {
+    "category": "food",
+    "title": "千年こうじや"
+  },
+  "maruiwa-jp": {
+    "category": "food",
+    "title": "丸岩安藤わさび店"
+  },
+  "koikeya-pridepotato-jp": {
+    "category": "food",
+    "title": "湖池屋プライドポテト"
+  },
+  "kyo-hayashiya-jp": {
+    "category": "sweets"
+  },
+  "odagaki-co-jp": {
+    "category": "food",
+    "title": "小田垣商店"
+  },
+  "imo-itsumo-com": {
+    "category": "sweets",
+    "title": "菓処 芋いつも"
+  },
+  "nerunoda-house-wf-co-jp": {
+    "category": "food",
+    "title": "ネルノダ｜ハウスウェルネスフーズ"
+  },
+  "partheno-gy-jp": {
+    "category": "food",
+    "title": "ギリシャヨーグルト パルテノ"
+  },
+  "lp-snaq-me": {
+    "category": "food",
+    "title": "snaq.me"
+  },
+  "shop-fruoats-jp": {
+    "category": "food",
+    "title": "FruOats（フルオーツ）"
+  },
+  "sukusukuball-jp": {
+    "category": "food",
+    "title": "SUKUSUKU BALL"
+  },
+  "legs-co-jp": {
+    "category": "corporate",
+    "title": "株式会社レッグス"
+  },
+  "positive-co-jp": {
+    "category": "corporate",
+    "title": "ポジティブドリームパーソンズ"
+  },
+  "unbundle-tokyo": {
+    "category": "drink",
+    "title": "UNBUNDLE"
+  },
+  "selvice-co-jp-recruit": {
+    "category": "recruit",
+    "title": "セルビスグループ 採用サイト"
+  },
+  "longlife-holding-co-jp": {
+    "category": "corporate",
+    "title": "ロングライフホールディング"
+  },
+  "wingvillage-holy-jp": {
+    "category": "restaurant",
+    "title": "手延べ餃子BAR Wing Village"
+  },
+  "jfe-systems-com": {
+    "category": "tech",
+    "title": "JFEシステムズ"
+  },
+  "rainbowdiscoclub-com": {
+    "category": "culture",
+    "title": "Rainbow Disco Club"
+  },
+  "saiyo-sme-co-jp-graduate-23": {
+    "category": "recruit",
+    "title": "ソニーミュージックグループ 新卒採用"
+  },
+  "recruit-uuum-co-jp": {
+    "category": "recruit",
+    "title": "UUUM 採用サイト"
+  },
+  "tokyojihen-com": {
+    "category": "culture",
+    "title": "東京事変"
+  },
+  "asobisystem-com": {
+    "category": "culture",
+    "title": "アソビシステム"
+  },
+  "kabukato-com": {
+    "category": "architecture",
+    "title": "株式会社カトウ"
+  },
+  "nakaniwainc-jp": {
+    "category": "architecture",
+    "title": "中庭住宅"
+  },
+  "seki-koumuten-co-jp": {
+    "category": "architecture",
+    "title": "関工務店"
+  },
+  "babaken-jp": {
+    "category": "architecture",
+    "title": "馬場建築"
+  },
+  "clasico-nomura-jp": {
+    "category": "architecture",
+    "title": "clasico｜野村建設"
+  },
+  "matsushitagumi-com": {
+    "category": "architecture",
+    "title": "松下組"
+  },
+  "lifelabel-jp": {
+    "category": "architecture",
+    "title": "LIFE LABEL"
+  },
+  "annajona-is": {
+    "category": "restaurant",
+    "title": "Anna Jóna"
+  },
+  "kyotobrewing-com": {
+    "category": "drink",
+    "title": "京都醸造 Kyoto Brewing Co."
+  },
+  "miyoshi-gifu-jp": {
+    "category": "architecture",
+    "title": "株式会社MIYOSHI"
+  },
+  "axseed-arc-jp": {
+    "category": "architecture",
+    "title": "アクシード設計事務所"
+  },
+  "repair-meister-jp": {
+    "category": "architecture",
+    "title": "リペアマイスター"
+  },
+  "u-spaceplanning-com": {
+    "category": "architecture",
+    "title": "ユースペースプランニング"
+  },
+  "en-house-com": {
+    "category": "architecture",
+    "title": "EN HOUSE"
+  },
+  "azuma-office-jp": {
+    "category": "architecture",
+    "title": "東土地測量・東土地家屋調査士事務所"
+  },
+  "syo-ei-com": {
+    "category": "architecture",
+    "title": "松栄建設"
+  },
+  "buildearth-co-jp": {
+    "category": "architecture",
+    "title": "株式会社ビルドアース"
+  },
+  "maeda-co-jp-recruit": {
+    "category": "recruit",
+    "title": "前田建設工業 採用サイト"
+  },
+  "sandanbeki-com": {
+    "category": "travel",
+    "title": "三段壁洞窟"
+  },
+  "sw-gifu-com": {
+    "category": "culture",
+    "title": "サイエンスワールド"
+  },
+  "ideskyokohama-com": {
+    "category": "education",
+    "title": "アイデスク横浜自習室"
+  },
+  "place2-5-oliverinc-co-jp": {
+    "category": "architecture",
+    "title": "Place2.5｜株式会社オリバー"
+  },
+  "zenandbed-com": {
+    "category": "travel",
+    "title": "望月庵 ZEN&BED",
+    "featured": true
+  },
+  "japanbyvan-com": {
+    "category": "travel",
+    "title": "Japan by Van"
+  },
+  "hodaigi-camp-jp": {
+    "category": "travel",
+    "title": "ほうだいぎキャンプ場",
+    "featured": true
+  },
+  "glamping-gokan-com": {
+    "category": "travel",
+    "title": "グランピング五感"
+  },
+  "glamping-himitsukichi-com": {
+    "category": "travel",
+    "title": "大自然のひみつきち"
+  },
+  "ikeda-wj-org-castle-php": {
+    "category": "travel",
+    "title": "いけだワイン城"
+  },
+  "saito-hajimeru-com": {
+    "category": "travel",
+    "title": "西都はじめるPROJECT"
+  },
+  "warp-city": {
+    "category": "travel",
+    "title": "ワープシティ"
+  },
+  "e-iju-net": {
+    "category": "travel",
+    "title": "えひめ移住ネット"
+  },
+  "brownbag-jp": {
+    "category": "corporate"
+  },
+  "sho-ryumokkou-com": {
+    "category": "craft",
+    "title": "匠龍木工社"
+  },
+  "ariafina-jp": {
+    "category": "product",
+    "title": "ARIAFINA"
+  },
+  "4w1h-jp": {
+    "category": "product",
+    "title": "4w1h 燕三条キッチン研究所"
+  },
+  "logicool-co-jp-ja-jp": {
+    "category": "product",
+    "title": "ロジクール"
+  },
+  "ju-ren-jp": {
+    "category": "product",
+    "title": "充レン"
+  },
+  "bocco-me": {
+    "category": "product",
+    "title": "BOCCO emo"
+  },
+  "salonia-jp": {
+    "category": "product",
+    "title": "SALONIA"
+  },
+  "balmuda-com-jp": {
+    "category": "product",
+    "title": "BALMUDA",
+    "featured": true
+  },
+  "paypay-ne-jp": {
+    "category": "tech"
+  },
+  "cohaco-rip": {
+    "category": "product",
+    "title": "コハコ"
+  },
+  "coyama-net": {
+    "category": "cafe",
+    "title": "COYAMA"
+  },
+  "nosson-jp": {
+    "category": "travel",
+    "title": "一般社団法人nosson"
+  },
+  "rinn-co-jp": {
+    "category": "product",
+    "title": "RINN"
+  },
+  "suzuki-engei-jp": {
+    "category": "food",
+    "title": "すずき園芸"
+  },
+  "suu-haa-jp": {
+    "category": "travel",
+    "title": "SuuHaa（スーハー）"
+  },
+  "umikara-co-jp": {
+    "category": "food",
+    "title": "UMIKARA（うみから）"
+  },
+  "jti-co-jp": {
+    "category": "corporate",
+    "title": "JT（日本たばこ産業）"
+  },
+  "ill-co-jp": {
+    "category": "tech",
+    "title": "株式会社アイル"
+  },
+  "core-co-jp": {
+    "category": "tech",
+    "title": "株式会社コア"
+  },
+  "kktisc-co-jp": {
+    "category": "tech",
+    "title": "株式会社テスク"
+  },
+  "solxyz-co-jp": {
+    "category": "tech",
+    "title": "株式会社ソルクシーズ"
+  },
+  "hacomono-jp": {
+    "category": "tech"
+  },
+  "infcurion-com": {
+    "category": "tech",
+    "title": "インフキュリオン"
+  },
+  "aucfan-co-jp": {
+    "category": "tech",
+    "title": "オークファン"
+  },
+  "i-freek-co-jp": {
+    "category": "tech",
+    "title": "アイフリークモバイル"
+  },
+  "pnrm-co-jp": {
+    "category": "tech",
+    "title": "株式会社パノラマ"
+  },
+  "goodpatch-com": {
+    "category": "tech"
+  },
+  "rydgen-jp": {
+    "category": "tech",
+    "title": "株式会社雷神inc."
+  },
+  "fabrica-inc-jp": {
+    "category": "tech",
+    "title": "Fabrica. inc."
+  },
+  "geechs-com": {
+    "category": "tech",
+    "title": "ギークス株式会社"
+  },
+  "spacemarket-co-jp": {
+    "category": "tech",
+    "title": "スペースマーケット"
+  },
+  "anycolor-co-jp": {
+    "category": "culture",
+    "title": "ANYCOLOR"
+  },
+  "edogawa-juukou-com": {
+    "category": "corporate",
+    "title": "江戸川重工"
+  },
+  "toyogosei-co-jp": {
+    "category": "corporate",
+    "title": "東洋合成工業"
+  },
+  "tsuchiya-inten-jp": {
+    "category": "craft",
+    "title": "土屋印店"
+  },
+  "100th-craypas-co-jp": {
+    "category": "craft",
+    "title": "サクラクレパス 創業100周年特設サイト",
+    "featured": true
+  },
+  "kumanofude-com": {
+    "category": "craft",
+    "title": "熊野筆セレクトショップ"
+  },
+  "kirala-jp": {
+    "category": "corporate",
+    "title": "株式会社Kirala"
+  },
+  "sasawashi-com": {
+    "category": "craft",
+    "title": "SASAWASHI"
+  },
+  "blumenstrauss-jp": {
+    "category": "product",
+    "title": "Blumenstrauss"
+  },
+  "kureha-co-jp": {
+    "category": "corporate",
+    "title": "クレハ"
+  },
+  "nippon-kikai-shoji-co-jp": {
+    "category": "corporate",
+    "title": "日本機械商事"
+  },
+  "shartproject-com": {
+    "category": "culture",
+    "title": "SH GALLERY"
+  },
+  "chodoii-yosegaki-com": {
+    "category": "webapp",
+    "title": "ちょうどいいよせがきサイト"
+  },
+  "siro-kyoto": {
+    "category": "craft",
+    "title": "素—siro"
+  },
+  "has-story-jp": {
+    "category": "corporate",
+    "title": "HAS"
+  },
+  "unit-base-com": {
+    "category": "tech",
+    "title": "株式会社ユニットベース"
+  },
+  "oilshock-jp": {
+    "category": "corporate",
+    "title": "Oilshock Designs"
+  },
+  "h-products-co-jp": {
+    "category": "corporate",
+    "title": "博報堂プロダクツ"
+  },
+  "dawn-corp-co-jp": {
+    "category": "tech",
+    "title": "株式会社ドーン"
+  },
+  "idnet-hd-co-jp": {
+    "category": "tech",
+    "title": "IDホールディングス"
+  },
+  "brand-studysapuri-jp": {
+    "category": "education",
+    "title": "スタディサプリ BRAND SITE"
+  },
+  "corp-every-tv": {
+    "category": "tech",
+    "title": "株式会社エブリー"
+  },
+  "digitalist-web-jp": {
+    "category": "tech",
+    "title": "営業DX Handbook by Sansan"
+  },
+  "kodomonooka-nursery-jp": {
+    "category": "education",
+    "title": "こどもの丘ナーサリー"
+  },
+  "poppins-co-jp-recruit": {
+    "category": "recruit",
+    "title": "ポピンズ 採用サイト"
+  },
+  "chibayouchien-ed-jp": {
+    "category": "education",
+    "title": "千葉幼稚園"
+  },
+  "hiroshima-yy-com": {
+    "category": "education",
+    "title": "広島幼稚園"
+  },
+  "kamispo-jp": {
+    "category": "education",
+    "title": "かみむらスポーツ教室"
+  },
+  "mcs2u-com": {
+    "category": "education",
+    "title": "進学塾 M進"
+  },
+  "next100-shijonawate-gakuen-ac-jp": {
+    "category": "education",
+    "title": "四條畷学園 創立100周年記念サイト"
+  },
+  "ten-tokyo-shoseki-co-jp-text-shou": {
+    "category": "education",
+    "title": "東京書籍 小学校教科書"
+  },
+  "shiroito-co-jp": {
+    "category": "craft",
+    "title": "SHIROITO"
+  },
+  "humanmade-co-jp": {
+    "category": "product",
+    "title": "HUMAN MADE"
+  },
+  "kaiwatoorder-com": {
+    "category": "product",
+    "title": "会話とオーダーメイド"
+  },
+  "popo-q-co-jp": {
+    "category": "education",
+    "title": "通所介護ポポ・ケセラセラ"
+  },
+  "kodomotoiryo-com": {
+    "category": "education",
+    "title": "子どもと医療"
+  },
+  "kanazawa21-jp": {
+    "category": "culture",
+    "title": "金沢21世紀美術館"
+  },
+  "mpn-or-jp": {
+    "category": "culture",
+    "title": "一般社団法人 MPN"
+  },
+  "flower-valentine-com": {
+    "category": "culture",
+    "title": "フラワーバレンタイン"
+  },
+  "katch-co-jp-ex-recruit": {
+    "category": "recruit",
+    "title": "キャッチネットワーク 採用サイト"
+  },
+  "cri-co-jp": {
+    "category": "corporate",
+    "title": "クリーク･アンド･リバー社"
+  },
+  "cyberagent-co-jp": {
+    "category": "tech",
+    "title": "サイバーエージェント"
+  },
+  "yamato-energy-com": {
+    "category": "corporate",
+    "title": "大和電機グループ"
+  },
+  "yojiya-co-jp": {
+    "category": "product",
+    "title": "よーじやグループ"
+  },
+  "duo-reader-com": {
+    "category": "webapp",
+    "title": "duo·reader"
+  },
+  "karuku-image-tools-pages-dev": {
+    "category": "webapp",
+    "title": "かるく道具箱"
+  },
+  "naribako-com-hyokurabe": {
+    "category": "webapp",
+    "title": "表くらべ"
+  },
+  "skm-ad-com": {
+    "category": "webapp",
+    "title": "スキマド",
+    "featured": true
+  },
+  "hiromeba-com": {
+    "category": "webapp"
+  },
+  "nedan-live": {
+    "category": "webapp"
+  },
+  "vermillion-fudge-3a668a-netlify-app": {
+    "category": "webapp",
+    "title": "イベント出店利益シミュレーター"
+  },
+  "mottoecampus-com": {
+    "category": "webapp"
+  },
+  "rikkama-jp": {
+    "category": "webapp",
+    "title": "RIKKA M&A"
+  },
+  "mirairadar-com": {
+    "category": "webapp",
+    "title": "未来レーダー（MiraiRadar）"
+  },
+  "warimae-appbatake-com": {
+    "category": "webapp",
+    "title": "割前"
+  },
+  "loan-tenbin-appbatake-com": {
+    "category": "webapp",
+    "title": "ローン天秤"
+  },
+  "secustudy-gyomucraft-com": {
+    "category": "webapp",
+    "title": "SecuStudy"
+  },
+  "toeic-metaware-group": {
+    "category": "webapp",
+    "title": "TOEICリズム"
+  },
+  "webtestnavi-com": {
+    "category": "webapp"
+  },
+  "internet-kaisen-r-az-work": {
+    "category": "webapp",
+    "title": "わが家のネット回線診断"
+  },
+  "seikaku-test-com": {
+    "category": "webapp",
+    "title": "性格診断 無料"
+  },
+  "kondate-palette-pages-dev": {
+    "category": "webapp",
+    "title": "こんだてパレット"
+  },
+  "familybridge-jp": {
+    "category": "webapp",
+    "title": "FamilyBridge"
+  },
+  "kuratarou-tw-tech-jp": {
+    "category": "webapp",
+    "title": "蔵太郎（くらたろう）"
+  },
+  "meyonze-github-io-plenary": {
+    "category": "webapp",
+    "title": "設備手帖 Plenary"
+  },
+  "oshireco-oshiquest-fun": {
+    "category": "webapp",
+    "title": "推しびより"
+  },
+  "oshi-rest-flow-base44-app": {
+    "category": "webapp",
+    "title": "推しRest"
+  },
+  "nekotohoshi-com": {
+    "category": "webapp",
+    "title": "猫と星の占い部屋"
+  },
+  "senko-hanabi-appbatake-com": {
+    "category": "webapp",
+    "title": "線香花火"
+  },
+  "whistle-lab-appbatake-com": {
+    "category": "webapp",
+    "title": "口笛ラボ"
+  },
+  "gamerush-jp": {
+    "category": "webapp",
+    "title": "GameRush"
+  },
+  "tiermaru-com": {
+    "category": "webapp",
+    "title": "ティアまる"
+  },
+  "shortclips-jp": {
+    "category": "webapp",
+    "title": "ShortClip"
+  },
+  "wptoolslab-com-query-builder": {
+    "category": "webapp",
+    "title": "WP Query Builder"
+  },
+  "unicode-viewer-appbatake-com": {
+    "category": "webapp",
+    "title": "Unicode Viewer"
+  },
+  "vulneramigo-nortelia-co-jp": {
+    "category": "webapp"
+  }
+}
