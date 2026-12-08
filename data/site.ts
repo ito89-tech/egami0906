@@ -1,15 +1,15 @@
 // サイト全体の設定。名前やキャッチコピーはここを書き換えるだけで反映されます。
 export const site = {
-  nameJa: "山田 太郎",
-  nameEn: "Taro Yamada",
+  nameJa: "江上 遥大",
+  nameEn: "Haruto Egami",
   role: "Freelance Full-Stack Engineer",
   roleJa: "フリーランス フルスタックエンジニア",
   /** ヒーロー背景に輪郭線で描く英単語 */
   outlineWord: "fullstack",
-  title: "山田 太郎 | フリーランス フルスタックエンジニア",
+  title: "江上 遥大 | フリーランス フルスタックエンジニア",
   description:
     "フロントエンド・バックエンドからAWS / Google Cloud / Azureのインフラ構築・運用まで、ワンストップで対応するフリーランスのフルスタックエンジニアのポートフォリオサイトです。",
-  copyright: "Taro Yamada",
+  copyright: "Haruto Egami",
 };
 
 export const navItems = [

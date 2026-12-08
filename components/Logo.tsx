@@ -1,6 +1,6 @@
 import { site } from "@/data/site";
 
-/** 名前から作るワードマーク（例: taro.yamada） */
+/** 名前から作るワードマーク（例: haruto.egami） */
 export default function Logo({ className = "" }: { className?: string }) {
   const [first, ...rest] = site.nameEn.toLowerCase().split(" ");
   return (
