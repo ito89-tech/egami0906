@@ -1,4 +1,5 @@
 import { site } from "@/data/site";
+import HeroByobu from "./HeroByobu";
 import Logo from "./Logo";
 
 const lead = [
@@ -12,6 +13,8 @@ const lead = [
 export default function Hero() {
   return (
     <section className="mv" id="top" data-label="SCROLL DOWN">
+      <HeroByobu />
+
       <a href="#top" className="logo-fixed">
         <Logo />
         <span className="logo-sub">{site.role.toUpperCase()}</span>

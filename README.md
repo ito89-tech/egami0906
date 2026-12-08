@@ -20,6 +20,7 @@ npm run start    # ビルド結果の起動
 | サービス・スキル・技術スタック・クラウド・強み・依頼の流れ | `data/skills.ts` |
 | 実績のカテゴリー（名前と並び順） | `data/categories.ts` |
 | 各実績のカテゴリー・表示名・注目実績・非掲載 | `scripts/works-meta.json` |
+| ファーストビュー背景の屏風に並べる実績（2件で1扇、4の倍数件） | `components/HeroByobu.tsx` の `picks` |
 | 色・余白・アニメーション | `app/globals.css`（メインカラーは先頭の `--main` 系の変数） |
 
 `data/works.json` は自動生成ファイルなので直接編集せず、`scripts/works-meta.json` を直してから下の「実績データの再生成」を実行してください。

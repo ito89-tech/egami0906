@@ -623,6 +623,145 @@ em.g {
   background: #fff;
 }
 
+/* ---------- MV 背景：実績の屏風 ----------
+   実績のファーストビューを2枚ずつ貼った扇を、屏風のようにジグザグに折って並べます。
+   読み込み時に畳んだ状態から開き、その後はゆっくり左へ流れ続けます。 */
+/* 折れ角をアニメーションさせるために型を登録（未対応のブラウザでは開いた状態で表示） */
+@property --fold {
+  syntax: "<angle>";
+  inherits: true;
+  initial-value: 30deg;
+}
+.byobu {
+  /* 1扇の幅 */
+  --pw: 300px;
+  /* 開き終えたときの折れ角 */
+  --fold-end: 30deg;
+  --fold: var(--fold-end);
+  /* 開き始めの軸になる扇の番号（画面の右寄りから左右へ開く） */
+  --p: 4;
+  /* 屏風の上端の位置 */
+  --top: 46%;
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  perspective: 1600px;
+  perspective-origin: 62% 18%;
+  pointer-events: none;
+  animation: byobu-fade 1.4s ease 0.3s both;
+}
+.byobu-track {
+  position: absolute;
+  top: var(--top);
+  left: 0;
+  transform-style: preserve-3d;
+  animation:
+    byobu-open 3.6s cubic-bezier(0.3, 0.7, 0.15, 1) 0.4s both,
+    byobu-flow calc(var(--n) * 7s) linear 4s infinite;
+}
+.byobu-panel {
+  /* 奇数番目の扇は奥から手前へ折り返す */
+  --odd: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--pw);
+  display: grid;
+  gap: 5px;
+  padding: 5px;
+  background: #fff;
+  transform-origin: 0 50%;
+  transform: translate3d(
+      calc((var(--i) - var(--p)) * var(--pw) * cos(var(--fold)) + var(--p) * var(--pw) * cos(var(--fold-end))),
+      0,
+      calc(var(--odd) * var(--pw) * sin(var(--fold)) * -1)
+    )
+    rotateY(calc(var(--fold) * (1 - 2 * var(--odd))));
+  box-shadow: 0 30px 40px -24px rgba(43, 33, 71, 0.35);
+}
+.byobu-panel:nth-child(even) {
+  --odd: 1;
+}
+.byobu-panel img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--main-pale);
+}
+/* 折れ目ごとの光の当たり方 */
+.byobu-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.12), rgba(43, 33, 71, 0.08));
+}
+.byobu-panel:nth-child(even)::after {
+  background: linear-gradient(90deg, rgba(43, 33, 71, 0.24), rgba(43, 33, 71, 0.06));
+}
+/* 文字が載る左側ほど白く覆って、読みやすさを保つ */
+.byobu-veil {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(255, 255, 255, 0.92) 42%,
+    rgba(255, 255, 255, 0.74) 64%,
+    rgba(255, 255, 255, 0.3) 80%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+}
+@keyframes byobu-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes byobu-open {
+  from {
+    --fold: 88deg;
+  }
+  to {
+    --fold: var(--fold-end);
+  }
+}
+@keyframes byobu-flow {
+  to {
+    transform: translateX(calc(var(--n) * var(--pw) * cos(var(--fold-end)) * -1));
+  }
+}
+@media (max-width: 1023px) {
+  .byobu {
+    --pw: 230px;
+    --p: 3;
+    --top: calc(100% - 340px);
+  }
+  /* 文字が上から下まで続くので上ほど白く、左下の「プロフィール」の周りも白く覆う */
+  .byobu-veil {
+    background:
+      linear-gradient(90deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0) 50%),
+      linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.97) 0%,
+        rgba(255, 255, 255, 0.93) 50%,
+        rgba(255, 255, 255, 0.6) 78%,
+        rgba(255, 255, 255, 0.3) 100%
+      );
+  }
+}
+@media (max-width: 767px) {
+  .byobu {
+    --pw: 170px;
+    --p: 2;
+    --top: calc(100% - 260px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .byobu,
+  .byobu-track {
+    animation: none;
+  }
+}
+
 /* 丸ボタン付きリンク */
 .circle-link {
   display: inline-flex;
