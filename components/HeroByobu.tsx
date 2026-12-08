@@ -55,8 +55,10 @@ for (let i = 0; i < shots.length; i += 2) panels.push(shots.slice(i, i + 2));
 export default function HeroByobu() {
   // 同じ並びを2周分描いて、横に流れ続けてもつなぎ目が見えないようにする
   const loop = [...panels, ...panels];
+  // data-reveal：見出しの文字と同じタイミングで data-shown が付き、
+  // 文字のアニメーションが終わるのを待ってから屏風が動き出す（app/globals.css の --start）
   return (
-    <div className="byobu" aria-hidden>
+    <div className="byobu" data-reveal aria-hidden>
       <div className="byobu-track" style={{ ["--n" as string]: panels.length }}>
         {loop.map((pair, i) => (
           <div className="byobu-panel" key={i} style={{ ["--i" as string]: i }}>

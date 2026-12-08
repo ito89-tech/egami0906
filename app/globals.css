@@ -625,7 +625,7 @@ em.g {
 
 /* ---------- MV 背景：実績の屏風 ----------
    実績のファーストビューを2枚ずつ貼った扇を、屏風のようにジグザグに折って並べます。
-   読み込み時に畳んだ状態から開き、その後はゆっくり左へ流れ続けます。 */
+   見出しの文字のアニメーションが終わってから、畳んだ状態で現れて開き、その後はゆっくり左へ流れ続けます。 */
 /* 折れ角をアニメーションさせるために型を登録（未対応のブラウザでは開いた状態で表示） */
 @property --fold {
   syntax: "<angle>";
@@ -642,22 +642,30 @@ em.g {
   --p: 4;
   /* 屏風の上端の位置 */
   --top: 46%;
+  /* 動き出すまでの待ち時間：見出し → 説明文 → バッジの順に文字が現れ終わる約2.3秒の後 */
+  --start: 2.4s;
   position: absolute;
   z-index: -2;
   inset: 0;
   perspective: 1600px;
   perspective-origin: 62% 18%;
   pointer-events: none;
-  animation: byobu-fade 1.4s ease 0.3s both;
+  opacity: 0;
 }
 .byobu-track {
   position: absolute;
   top: var(--top);
   left: 0;
   transform-style: preserve-3d;
+}
+/* data-shown は見出しの文字と同時に付く（RevealObserver）ので、そこから --start だけ待って動き出す */
+.byobu[data-shown] {
+  animation: byobu-fade 1.2s ease var(--start) both;
+}
+.byobu[data-shown] .byobu-track {
   animation:
-    byobu-open 3.6s cubic-bezier(0.3, 0.7, 0.15, 1) 0.4s both,
-    byobu-flow calc(var(--n) * 7s) linear 4s infinite;
+    byobu-open 3.6s cubic-bezier(0.3, 0.7, 0.15, 1) var(--start) both,
+    byobu-flow calc(var(--n) * 7s) linear calc(var(--start) + 3.6s) infinite;
 }
 .byobu-panel {
   /* 奇数番目の扇は奥から手前へ折り返す */
@@ -715,6 +723,9 @@ em.g {
   from {
     opacity: 0;
   }
+  to {
+    opacity: 1;
+  }
 }
 @keyframes byobu-open {
   from {
@@ -755,9 +766,13 @@ em.g {
     --top: calc(100% - 260px);
   }
 }
+/* 動きを減らす設定では、最初から開いた状態で表示して止めておく */
 @media (prefers-reduced-motion: reduce) {
-  .byobu,
-  .byobu-track {
+  .byobu {
+    opacity: 1;
+  }
+  .byobu[data-shown],
+  .byobu[data-shown] .byobu-track {
     animation: none;
   }
 }
