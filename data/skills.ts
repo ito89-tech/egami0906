@@ -127,7 +127,7 @@ export const otherPlatforms = [
 export const strengths = [
   {
     no: "POINT 01",
-    image: "/images/strength-01.jpg",
+    image: "/images/strength-01-requirements.jpg",
     title: "窓口ひとつで、最初から最後まで",
     text: "ヒアリング・設計・開発・インフラ・運用まで、すべて私が直接担当。伝言ゲームが起きないから、認識のズレも手戻りも最小限です。",
     foot: "One-stop",

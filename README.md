@@ -72,7 +72,7 @@ npm run start    # ビルド結果の起動
 | `public/images/stack-backend.jpg` | https://images.unsplash.com/photo-1555066931-4365d14bab8c |
 | `public/images/stack-infra.jpg` | https://images.unsplash.com/photo-1558494949-ef010cbdcc31 |
 | `public/images/cloud.jpg` | https://images.unsplash.com/photo-1584169417032-d34e8d805e8b |
-| `public/images/strength-01.jpg` | https://images.unsplash.com/photo-1551836022-d5d88e9218df |
+| `public/images/strength-01-requirements.jpg` | https://images.unsplash.com/photo-1485988412941-77a35537dae4 |
 | `public/images/strength-02.jpg` | https://images.unsplash.com/photo-1461749280684-dccba630e2f6 |
 | `public/images/strength-03.jpg` | https://images.unsplash.com/photo-1551288049-bebda4e38f71 |
 
