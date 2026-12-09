@@ -625,25 +625,34 @@ em.g {
 
 /* ---------- MV 背景：実績の屏風 ----------
    実績のファーストビューを2枚ずつ貼った扇を、屏風のようにジグザグに折って並べます。
-   見出しの文字のアニメーションが終わってから、畳んだ状態で現れて開き、その後はゆっくり左へ流れ続けます。 */
-/* 折れ角をアニメーションさせるために型を登録（未対応のブラウザでは開いた状態で表示） */
-@property --fold {
+   見出しの文字のアニメーションが終わってから、畳んだ状態で現れて開き、その後はゆっくり左へ流れ続けます。
+   マウスで左右にドラッグすると屏風を送れて、上下にドラッグすると開き具合（折れ角）を変えられます。
+   流れとドラッグは components/ByobuDrag.tsx が --u（流れた量）と --fold-base（折れ角）を書き換えて動かします。 */
+.mv {
+  /* 屏風が動き出すまでの待ち時間：見出し → 説明文 → バッジの順に文字が現れ終わる約2.3秒の後 */
+  --start: 2.4s;
+}
+/* 開くときに上乗せする折れ角をアニメーションさせるために型を登録（未対応のブラウザでは開いた状態で表示） */
+@property --fold-open {
   syntax: "<angle>";
   inherits: true;
-  initial-value: 30deg;
+  initial-value: 0deg;
 }
 .byobu {
   /* 1扇の幅 */
   --pw: 300px;
-  /* 開き終えたときの折れ角 */
+  /* 開き終えたときの折れ角（上下にドラッグしたときの基準） */
   --fold-end: 30deg;
-  --fold: var(--fold-end);
+  /* 今の折れ角の基準。上下のドラッグで変わる */
+  --fold-base: var(--fold-end);
+  /* 流れた量（扇の枚数単位）。自動の流れと左右のドラッグで増減する */
+  --u: 0;
+  /* 左端に隙間が出ないよう、先頭を何扇ぶん左へずらしておくか */
+  --s: 2;
   /* 開き始めの軸になる扇の番号（画面の右寄りから左右へ開く） */
   --p: 4;
   /* 屏風の上端の位置 */
   --top: 46%;
-  /* 動き出すまでの待ち時間：見出し → 説明文 → バッジの順に文字が現れ終わる約2.3秒の後 */
-  --start: 2.4s;
   position: absolute;
   z-index: -2;
   inset: 0;
@@ -663,13 +672,13 @@ em.g {
   animation: byobu-fade 1.2s ease var(--start) both;
 }
 .byobu[data-shown] .byobu-track {
-  animation:
-    byobu-open 3.6s cubic-bezier(0.3, 0.7, 0.15, 1) var(--start) both,
-    byobu-flow calc(var(--n) * 7s) linear calc(var(--start) + 3.6s) infinite;
+  animation: byobu-open 3.6s cubic-bezier(0.3, 0.7, 0.15, 1) var(--start) both;
 }
 .byobu-panel {
   /* 奇数番目の扇は奥から手前へ折り返す */
   --odd: 0;
+  /* 今の折れ角（開くアニメーション中は上乗せ分だけ深く折れている） */
+  --f: min(calc(var(--fold-base) + var(--fold-open)), 88deg);
   position: absolute;
   top: 0;
   left: 0;
@@ -680,11 +689,14 @@ em.g {
   background: #fff;
   transform-origin: 0 50%;
   transform: translate3d(
-      calc((var(--i) - var(--p)) * var(--pw) * cos(var(--fold)) + var(--p) * var(--pw) * cos(var(--fold-end))),
+      calc(
+        (var(--i) - var(--s) - var(--u) - var(--p)) * var(--pw) * cos(var(--f)) + var(--p) * var(--pw) *
+          cos(var(--fold-end))
+      ),
       0,
-      calc(var(--odd) * var(--pw) * sin(var(--fold)) * -1)
+      calc(var(--odd) * var(--pw) * sin(var(--f)) * -1)
     )
-    rotateY(calc(var(--fold) * (1 - 2 * var(--odd))));
+    rotateY(calc(var(--f) * (1 - 2 * var(--odd))));
   box-shadow: 0 30px 40px -24px rgba(43, 33, 71, 0.35);
 }
 .byobu-panel:nth-child(even) {
@@ -729,16 +741,65 @@ em.g {
 }
 @keyframes byobu-open {
   from {
-    --fold: 88deg;
+    --fold-open: calc(88deg - var(--fold-end));
   }
   to {
-    --fold: var(--fold-end);
+    --fold-open: 0deg;
   }
 }
-@keyframes byobu-flow {
-  to {
-    transform: translateX(calc(var(--n) * var(--pw) * cos(var(--fold-end)) * -1));
+/* ドラッグで動かせるようになったら（ByobuDrag が data-byobu-drag を付ける） */
+.mv[data-byobu-drag] {
+  cursor: grab;
+  /* タッチ操作では左右のスワイプを屏風に、上下はページのスクロールに */
+  touch-action: pan-y pinch-zoom;
+}
+.mv[data-byobu-drag].is-grabbing {
+  cursor: grabbing;
+  user-select: none;
+}
+/* 操作の案内（マウスで操作できる環境だけに表示。一度ドラッグすると消える） */
+.byobu-hint {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  display: none;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 16px 7px;
+  background: #fff;
+  border: 1px solid var(--main);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.byobu-hint svg {
+  width: 22px;
+  height: 22px;
+  margin-top: -2px;
+  stroke: var(--main-deep);
+}
+.byobu-hint b {
+  font-family: var(--font-en);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--main-deep);
+}
+.byobu-hint span {
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--sub);
+}
+@media (hover: hover) and (pointer: fine) {
+  .byobu-hint {
+    display: flex;
   }
+}
+.byobu[data-shown] ~ .byobu-hint {
+  animation: byobu-fade 0.8s ease calc(var(--start) + 3.2s) both;
+}
+.mv[data-byobu-used] .byobu-hint {
+  opacity: 0 !important;
 }
 @media (max-width: 1023px) {
   .byobu {
@@ -766,13 +827,15 @@ em.g {
     --top: calc(100% - 260px);
   }
 }
-/* 動きを減らす設定では、最初から開いた状態で表示して止めておく */
+/* 動きを減らす設定では、最初から開いた状態で表示して止めておく（ドラッグでは動かせる） */
 @media (prefers-reduced-motion: reduce) {
-  .byobu {
+  .byobu,
+  .byobu-hint {
     opacity: 1;
   }
   .byobu[data-shown],
-  .byobu[data-shown] .byobu-track {
+  .byobu[data-shown] .byobu-track,
+  .byobu[data-shown] ~ .byobu-hint {
     animation: none;
   }
 }
